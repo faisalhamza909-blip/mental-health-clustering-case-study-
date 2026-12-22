@@ -5,6 +5,7 @@ Case study for the IU course **DLBDSMLUSL01 – Machine Learning: Unsupervised L
 ## Goal
 Group employees from a mental health survey into interpretable clusters, to help an HR department target a preventive mental health programme.
 
+## Data
 OSMI Mental Health in Tech Survey 2016 (1,433 respondents, 63 questions) by Open Sourcing Mental Illness (OSMI).
 
 Source: https://www.kaggle.com/osmi/mental-health-in-tech-2016
